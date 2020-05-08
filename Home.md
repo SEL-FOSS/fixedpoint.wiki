@@ -1,5 +1,3 @@
-# fixedpoint Wiki Home
-
 This wiki contains information useful for fixedpoint users and contributors.
 
 You can edit this wiki as needed. 
