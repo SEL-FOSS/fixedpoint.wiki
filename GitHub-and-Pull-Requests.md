@@ -1,53 +1,70 @@
-# Contributing to fixedpoint
+Here is a suggested git workflow for contibuting code/documentation changes
+(based on mypy's wiki [Using Git And GitHub][1]):
 
-A sincere __thank you__ for your interest in contributing - one of the primary
-reasons this was open-sourced in the first place was to have community
-involvement.
+1. Set up Git on your computer ([instructions][2]).
+2. Create a GitHub account (unless you already have one).
+3. Navigate to https://github.com/Schweitzer-Engineering-Laboratories/fixedpoint
+   and "fork" the repository (icon in the top right of the browser). This gives
+   you a clone of the repo hosted at GitHub under your GitHub account.
+4. Clone a local copy of your own fork of the repository. This creates a
+   directory `fixedpoint` under the current working directory. For example:
+```
+$ git clone https://github.com/<your-account>/fixedpoint.git
+```
+5. Change the directory to the original cloned repo (fixedpoint):
+```
+$ cd fixedpoint
+```
+6. Create a new branch in the local fixedpoint repo for your changes 
+   (replace <branch-name> with a descriptive but short name):
+```
+$ git checkout -b <branch-name>
+```
+7. Now commit some changes to your local copy of the repository.
+8. Test your changes a bit and fix any bugs you find.
+9. Push the changes to the repo hosted under your GitHub account:
+```
+$ git push -u origin <branch-name>
+```
+10. Send a pull request according to these instructions:
+    https://help.github.com/articles/creating-a-pull-request
+11. Now the fixedpoint developers will review and merge your changes. This may 
+    take a few days (or more), depending on how busy the developers are.
+12. You probably want to check out the master branch again before continuing
+    from step 5 for another contribution:
+```
+$ git checkout master
+```
 
-## Bugfix/Feature/Documentation Requests
+## More information
 
-Bugs, feature requests, and documentation requests are tracked as
-[GitHub issues][1]. Before creating an issue, review existing open issues to
-avoid duplication. 
+The above description did not mention some important things such as how to 
+fetch and merge changes from the main fixedpoint repo. Read this for more
+information:
 
-* If the issue exists, either add a thumbs up reaction :+1: or add a comment
-  with your specific use case.
-* If the issue does not exist, create one. A moderator will respond in a timely
-  manner.
+* https://help.github.com/articles/fork-a-repo
 
-## Fixing Bugs and Correcting Documentation
+Git tutorials for svn users:
 
-If you want to fix bugs yourself, fork the repository, make the changes, and 
-submit a pull request (PR) with your changes (the [wiki][] explains this in
-more detail). Ensure the PR description clearly describes the problem(s) and
-solution(s). Include the issue number (if there is not one, please create one).
+* https://git.wiki.kernel.org/index.php/GitSvnCrashCourse
 
-## Adding Features/Documentation
+General git information:
 
-If you want to add features and/or documentation, fork the repository, make the
-changes, and submit a pull request (PR) with your changes (the [wiki][] explains
-this in more detail). Ensure the PR description clearly describes the changes 
-you made. Include the issue number (if there is not one, please create one).
+  * [Pro Git (online book)][3]
+  * [Introduction to git at GitHub][4]
 
-## Releases
+More about branching in git (it's not like in Subversion):
 
-* [Pre-releases][2] are primarily to verify expected behavior. Pre-releases are
-  followed shortly thereafter with a normal release. 
-* All releases must have an entry in the [changelog][3].
-* Documentation changes without code changes do not justify a release. 
+* http://learn.github.com/p/branching.html
+* http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging
 
-# Helpful Links
+Using hg to access git repositories (not verified; please edit this and add a
+comment if you try this):
 
-* [fixedpoint issues][1]
-* [fixedpoint versioning API][2]
-* [fixedpoint changelog][3]
-* [fixedpoint wiki][wiki]
-* [Github: Fork a Repository][5]
-* [Github: Creating Pull Requests from a Fork][4]
+* http://hg-git.github.com/ 
+* http://mercurial.selenic.com/wiki/HgGit
 
-[1]: https://github.com/Schweitzer-Engineering-Laboratories/fixedpoint/issues
-[2]: https://github.com/Schweitzer-Engineering-Laboratories/fixedpoint#versioning-api
-[3]: https://github.com/Schweitzer-Engineering-Laboratories/fixedpoint/blob/master/changelog.md
-[4]: https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork
-[5]: https://help.github.com/articles/fork-a-repo
-[wiki]: https://github.com/Schweitzer-Engineering-Laboratories/fixedpoint/wiki
+[1]: https://github.com/python/mypy/wiki/Using-Git-And-GitHub
+[2]: https://help.github.com/articles/set-up-git/
+[3]: http://git-scm.com/book
+[4]: http://learn.github.com/p/intro.html
